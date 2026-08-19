@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <div class="todo-card">
+
+            <!-- Header -->
+            <header class="header">
+                <div class="header-text">
+                    <h1>TaskFlow</h1>
+                    <p>Organize your work and stay productive.</p>
+                </div>
+
+                <div class="task-counter">
+                    <span>Total Tasks</span>
+                    <h2 id="taskCount">0</h2>
+                </div>
+            </header>
+
+            <!-- Add Task -->
+            <section class="add-task">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What would you like to accomplish today?"
+                    autocomplete="off"
+                >
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+            </section>
+
+            <!-- Task List -->
+            <section class="tasks">
+                <ul id="taskList"></ul>
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
